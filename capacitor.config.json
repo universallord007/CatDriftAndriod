@@ -1,0 +1,9 @@
+{
+  "appId": "com.Dipankar.app",
+  "appName": "CatDrift",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https"
+  },
+  "backgroundColor": "#000000"
+}

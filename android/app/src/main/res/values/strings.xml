@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CatDrift</string>
+    <string name="title_activity_main">CatDrift</string>
+    <string name="package_name">com.Dipankar.app</string>
+    <string name="custom_url_scheme">com.Dipankar.app</string>
+</resources>
